@@ -27,6 +27,8 @@
  margin: 5dvh;
  padding: 5px;
  margin-inline: auto;
+ border: 1px solid black;
+ border-radius: 5%;
 }
 .gold-counter h1{
  min-width: 7ch;
@@ -39,6 +41,7 @@ select {
  display: flex;
  padding: 1dvw;
  text-align: center;
+ background-color: lightgray;
 }
 
 .stat-form{
@@ -49,6 +52,7 @@ select {
  border: 1px solid black;
  margin: 0;
  font-size: clamp(10px, 20px + 2dvw, 20px);
+ background-color: lightgray;
 }
 
 .upgrade-button{
@@ -56,6 +60,9 @@ select {
  max-width: 30dvw;
  margin-inline: auto;
  font-size: clamp(10px, 20px + 2dvw, 20px);
+ background-color: lightgray;
+ padding: 1dvh;
+ border-radius: 5%;
 }
 
 .row-container{
@@ -72,4 +79,9 @@ select {
  list-style-type: none;
  gap: 1dvh;
  font-size: clamp(10px, 20px + 2dvw, 20px);
+ background-color: lightgray;
+ padding: 1dvw;
+ margin: 0;
+ border: 1px solid black;
+ border-radius: 5%;
 }

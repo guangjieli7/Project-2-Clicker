@@ -5,3 +5,15 @@
 button, select{
  font: inherit;
 }
+
+body::before{
+ content: "";
+ background-image: url('./assets/cave.jpg');
+ background-position: center;
+ background-size: cover;
+ inset: 0;
+ position: fixed;
+ z-index: -1;
+ pointer-events: none;
+ opacity: 0.6;
+}
