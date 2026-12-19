@@ -35,3 +35,17 @@
   font-family: "Courier New", "Lucida Console", monospace;
   font-size: clamp(10px, 20px + 2vw, 70px);
 }
+
+select {
+ padding: 5px;
+ text-align: center;
+}
+
+.stat-form{
+  max-width: fit-content;
+}
+.stat-form p{
+  text-align: center;
+  border: 1px solid black;
+  margin: 0;
+}

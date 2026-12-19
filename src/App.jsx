@@ -4,6 +4,7 @@ import Clicker from './components/Clicker.jsx'
 import GoldCounter from './components/GoldCounter.jsx'
 import RockUpgrade from './components/RockUpgrade.jsx'
 import ClickUpgrade from './components/ClickUpgrade.jsx'
+import StatsDisplay from './components/StatsDisplay.jsx'
 import rocks from './data/values.js'
 
 function App() {
@@ -12,11 +13,18 @@ function App() {
  const [rockCost, setRockCost] = useState(10)
  const [power, setPower] = useState(1)
  const [clickCost, setClickCost] = useState(5)
+ const [totalClicks, setTotalClicks] = useState(0)
+ const [totalGold, setTotalGold] = useState(0)
+
 
  const isRockMaxed = rock.id >= rocks.length
  const isClickMaxed = power >= 10
 
- const handleClick = () => setGold(currentGold => currentGold + rock.value * power)
+ const handleClick = () => {
+  setGold(currentGold => currentGold + rock.value * power)
+  setTotalClicks(totalClicks => totalClicks + 1)
+  setTotalGold(totalGold => totalGold + rock.value * power)
+ }
  const handleRockUpgrade = () => {
     if (gold >= rockCost && !isRockMaxed) {
       setGold(currentGold => currentGold - rockCost)
@@ -38,6 +46,7 @@ function App() {
    <Clicker img={rock.img} onClick={handleClick}></Clicker>
    <RockUpgrade cost={rockCost} gold={gold} maxed={isRockMaxed} onClick={handleRockUpgrade}></RockUpgrade>
    <ClickUpgrade cost={clickCost} gold={gold} maxed={isClickMaxed} onClick={handleClickUpgrade}></ClickUpgrade>
+   <StatsDisplay totalClicks={totalClicks} totalGold = {totalGold} goldPerClick={rock.value * power}></StatsDisplay>
   </>
  )
 }
