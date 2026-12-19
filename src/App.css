@@ -1,11 +1,10 @@
 #root{
   display: flex;
   flex-direction: column;
-  justify-content: top;
+  justify-content: flex-start;
   align-content: center;
-  gap: 10vh;
-  margin: 10vh;
-  min-height: 100vh;
+  margin-top: 5dvh;
+  min-height: 90dvh;
 }
 .clicker-button{
   display: block;
@@ -15,6 +14,11 @@
 }
 .clicker-button:active{
   transform: scale(1.05);
+}
+.clicker-image{
+  object-fit: contain;
+  width: 40vw;
+  aspect-ratio: 1/1;
 }
 
 .gold-counter{
