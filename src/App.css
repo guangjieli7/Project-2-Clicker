@@ -1,0 +1,7 @@
+.clicker-button{
+  border: none;
+  background: none;
+}
+.clicker-button:active{
+  transform: scale(1.05)
+}
