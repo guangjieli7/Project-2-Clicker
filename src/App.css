@@ -1,51 +1,75 @@
 #root{
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  align-content: center;
-  margin-top: 5dvh;
-  min-height: 90dvh;
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ align-content: center;
+ min-height: 90dvh;
 }
 .clicker-button{
-  display: block;
-  margin-inline: auto;
-  border: none;
-  background: none;
+ display: block;
+ margin-inline: auto;
+ border: none;
+ background: none;
 }
 .clicker-button:active{
-  transform: scale(1.05);
+ transform: scale(1.05);
 }
 .clicker-image{
-  object-fit: contain;
-  width: 40vw;
-  aspect-ratio: 1/1;
+ object-fit: contain;
+ margin-left: 5dvw;
+ height: 30dvh;
+ aspect-ratio: 1/1;
 }
 
 .gold-counter{
-  background-color: #ee9c30;
-  width: fit-content;
-  margin-left: 4vw;
-  padding: 5px;
-  margin-inline: auto;
+ background-color: #ee9c30;
+ width: fit-content;
+ margin: 5dvh;
+ padding: 5px;
+ margin-inline: auto;
 }
 .gold-counter h1{
-  min-width: 7ch;
-  margin: 0;
-  white-space: nowrap;
-  font-family: "Courier New", "Lucida Console", monospace;
-  font-size: clamp(10px, 20px + 2vw, 70px);
+ min-width: 7ch;
+ margin: 0;
+ white-space: nowrap;
+ font-size: clamp(10px, 20px + 2dvw, 70px);
 }
 
 select {
- padding: 5px;
+ display: flex;
+ padding: 1dvw;
  text-align: center;
 }
 
 .stat-form{
-  max-width: fit-content;
+ max-width: fit-content;
 }
 .stat-form p{
-  text-align: center;
-  border: 1px solid black;
-  margin: 0;
+ text-align: center;
+ border: 1px solid black;
+ margin: 0;
+ font-size: clamp(10px, 20px + 2dvw, 20px);
+}
+
+.upgrade-button{
+ min-width: fit-content;
+ max-width: 30dvw;
+ margin-inline: auto;
+ font-size: clamp(10px, 20px + 2dvw, 20px);
+}
+
+.row-container{
+ display: flex;
+ flex-direction: row;
+ align-items: center;
+ justify-content: center;
+ flex-wrap: wrap;
+ margin-inline: 10dvw;
+}
+.row-container ul{
+ display: flex;
+ flex-direction: column;
+ list-style-type: none;
+ gap: 1dvh;
+ font-size: clamp(10px, 20px + 2dvw, 20px);
 }

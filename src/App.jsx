@@ -43,10 +43,15 @@ function App() {
  return (
   <>
    <GoldCounter gold={gold}></GoldCounter>
-   <Clicker img={rock.img} onClick={handleClick}></Clicker>
+   <div className="row-container">
+    <StatsDisplay totalClicks={totalClicks} totalGold = {totalGold} goldPerClick={rock.value * power}></StatsDisplay>
+    <Clicker img={rock.img} onClick={handleClick}></Clicker>
+    <ul>
+     {rocks.map(rock => (<li key={rock.id}>{rock.name}: {rock.value} base gold</li>))}
+    </ul>
+   </div>
    <RockUpgrade cost={rockCost} gold={gold} maxed={isRockMaxed} onClick={handleRockUpgrade}></RockUpgrade>
    <ClickUpgrade cost={clickCost} gold={gold} maxed={isClickMaxed} onClick={handleClickUpgrade}></ClickUpgrade>
-   <StatsDisplay totalClicks={totalClicks} totalGold = {totalGold} goldPerClick={rock.value * power}></StatsDisplay>
   </>
  )
 }
